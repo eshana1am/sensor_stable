@@ -107,13 +107,14 @@ Turn off power by moving the switch back to the OFF position.
 
 There are a total of 11 parts that need to be 3D Printed, as shown above with preferably ASA type UV Resistant Filament
 These Include:
-    - Bottom Lid Piece with Mounting and Water Drain X 1 
-    - Bottom PCB Housing Plate X 1
-    - Middle Plates with Hollow Center Cutout X 4
-    - Top Plates with Solid Infill X 2 
-    - Top Mounting Piece x 1
-    - Top Mount with 1/2" NPT Thread & Solar Panel Mount x 1
-    - Sensor Module Mounting Piece x 1
+- Bottom Lid Piece with Mounting and Water Drain X 1 
+- Bottom PCB Housing Plate X 1
+- Middle Plates with Hollow Center Cutout X 4
+- Top Plates with Solid Infill X 2 
+- Top Mounting Piece x 1
+- Top Mount with 1/2" NPT Thread & Solar Panel Mount x 1
+- Sensor Module Mounting Piece x 1
+
 
 All can be printed without supports but a brim is recommended for better print stability. For better quality overall, a printer with an enclosure or a higher heat environment and dehumidification is recommended for printing with ASA Filament
  
@@ -122,13 +123,13 @@ All can be printed without supports but a brim is recommended for better print s
 </p>
 
 Additionally, the following hardware is also needed. These can be found on McMaster-Carr 
-    - 6" 8-32 Stainless Steel 18-8 Threaded Rods X 3 (McMaster 95412A821)
-    - 8-32 Nylon 6-6 Wingnut X 6 (McMaster 94924A009)
-    - 1/2" NPT Standard Male-Female PVC Connector X 2 (McMaster 4880K61)
-    - Small #3  Screws X 2 (no more than 1/8" in length)
-    - 1/2" NPT Gland 
-    - 1/2" PVC Pipe cut to approx. 6" in length or less
-    - Hollow Aluminum sphere which can be spray painted black 
+- 6" 8-32 Stainless Steel 18-8 Threaded Rods X 3 (McMaster 95412A821)
+- 8-32 Nylon 6-6 Wingnut X 6 (McMaster 94924A009)
+- 1/2" NPT Standard Male-Female PVC Connector X 2 (McMaster 4880K61)
+- Small #3  Screws X 2 (no more than 1/8" in length)
+- 1/2" NPT Gland 
+- 1/2" PVC Pipe cut to approx. 6" in length or less
+- Hollow Aluminum sphere which can be spray painted black 
 
 
 <p>
