@@ -102,10 +102,11 @@ Turn off power by moving the switch back to the OFF position.
 # Stage 4 - Housing Preparation
 
 <p align="center">
-<img src="../../img/ML22F/enclosure.jpeg" width="100%">
+<img src="../../WBGT_Temp/wbgt_all_shield_parts.png" width="100%">
 </p>
 
-There are a total of 11 parts that need to be 3D Printed, as shown above with preferably ASA type UV Resistant Filament
+There are a total of 11 parts that need to be 3D Printed, as shown above with ASA type UV Resistant Filament
+Some parts can also be done with PLA to conserve ASA filament or to ease the printing process if necessary
 These Include:
 - Bottom Lid Piece with Mounting and Water Drain X 1 
 - Bottom PCB Housing Plate X 1
@@ -116,13 +117,15 @@ These Include:
 - Sensor Module Mounting Piece x 1
 
 
-All can be printed without supports but a brim is recommended for better print stability. For better quality overall, a printer with an enclosure or a higher heat environment and dehumidification is recommended for printing with ASA Filament
+All can be printed without supports but a brim is recommended for better print stability. For better quality overall, a printer with an enclosure or a higher heat environment is recommended for printing with ASA Filament.
+Due to ASA's sensitivity, it is also recommended to have a filament dehumidifier for the ASA 
  
 <p align="center">
-<img src="../../img/ML22F/enclosure_w_bit.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_black_globe_hw.png" width="50%">
 </p>
 
-Additionally, the following hardware is also needed. These can be found on McMaster-Carr 
+Additionally, the following hardware is also needed
+Some McMaster-Carr Part Numbers are also provided for reference
 - 6" 8-32 Stainless Steel 18-8 Threaded Rods X 3 (McMaster 95412A821)
 - 8-32 Nylon 6-6 Wingnut X 6 (McMaster 94924A009)
 - 1/2" NPT Standard Male-Female PVC Connector X 2 (McMaster 4880K61)
@@ -132,29 +135,36 @@ Additionally, the following hardware is also needed. These can be found on McMas
 - Hollow Aluminum sphere which can be spray painted black 
 
 
-<p>
-<img src="../../img/ML22F/hole_in_top.jpeg" width="45%">
-<img src="../../img/ML22F/sensor_in_top.jpeg" width="45%">
+
+<img src="../../img/WBGT_Temp/wbgt_pla_or_asa.png" width="45%">
 </p>
 
-Start by 3D Printing the Bottom Lid with Mounting, the top mounting, the solar panel mount, and the Sensor Module Mounting all at 50% Infill Density. 
-These can be printed with PLA but ASA is recommended to better resist UV deformation and warping. 
+Start by 3D Printing the Bottom Lid with Mounting, the solar panel mount, and the Sensor Module Mounting.
+While ASA would be recommended, these parts can be printed at a default infill density with PLA 
+
 
 <p align="center">
-<img src="../../img/ML22F/antenna_hole.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_mount_asa.png" width="50%">
 </p>
 
-Continue by Printing the Bottom PCB Housing at 50% Infill Density. 
+Continue by Printing the top mounting at 50% Infill Density. 
 This should be done with ASA 
 
 <p align="center">
-<img src="../../img/ML22F/gland_hole.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgth_pcbholder_asa.png" width="50%">
+</p>
+
+Continue by Printing the Bottom PCB holder with ASA at 50% Infill Density. 
+This should be done with ASA 
+
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_middle_asa.png" width="50%">
 </p>
 
 Print 4 Middle Plates with center cutouts at 50% Infill Density also with ASA.
 
 <p align="center">
-<img src="../../img/ML22F/gland_in_enclosure.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_top_asa.png"  width="50%">
 </p>
 
 Finally, Print 2 top plates that don't have a central cutout. 
@@ -181,16 +191,21 @@ Push the remaining NPT connector Female end and the connector bonded to the glob
 
 # Stage 5 - Preparing the Sensors and Solar Panel 
 
-The Sensors Needed are the SHT-45 Sensor and a simple thermistor, but a BME280 or any other temperature I2C compatible will work, as shown below.
-A solar panel for recharging the battery is also needed 
-4-conductor and 2-conductor cables are needed for the assembly
+The Following electrnics should now be needed  
+- Adafruit SHT-45 Sensor
+- NTC Thermistor 10KOHM 3950K BEAD (DigiKey 570-1065-ND)
+- Voltaic Solar Panel (Model: P123 R2B) for recharging the battery 
+- Sparkfun Qwiic Adapter (DigiKey 1568-14495-ND)
+- Sparkfun Qwiic Connector Male-Male
+
+4-conductor (4 wires) and 2-conductor (2 wires) cables are needed for the assembly
 
 <p align="center">
 <img src="../../img/US-Sensor/soldering_sensor.jpeg" width="50%">
 </p>
 
 Begin by soldering stripping the 4-conductor cable 
-Solder two of the wires/conductors to the "VIN" Positive and "GND" Ground Pins 
+Solder two of the wires/conductors to the "VIN" Positive and "GND" Ground Pins on the Qwiic adapter
 Make note of what color wire each pin is connected to 
 
 <p align="center">
@@ -239,7 +254,6 @@ Screw in the PCB with MCU using #3 screws in the bottom PCB Holding plate and se
 </p>
 
 Remove support material on the bottom Lid mount and thread a 1/4" NPT Cable gland through the corresponding hole as shown
-The plastic nut for the gland should be in the recessed area on the inside of the plate as shown
 
 <p>
 <img src="../../img/HTCC-AB02/secure_MCU.jpeg" width="45%">
