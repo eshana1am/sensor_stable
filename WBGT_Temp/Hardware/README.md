@@ -134,41 +134,33 @@ Some McMaster-Carr Part Numbers are also provided for reference
 - 1/2" PVC Pipe cut to approx. 6" in length or less
 - Hollow Aluminum sphere which can be spray painted black 
 
-
-
-<img src="../../img/WBGT_Temp/wbgt_pla_or_asa.png" width="45%">
-</p>
-
 Start by 3D Printing the Bottom Lid with Mounting, the solar panel mount, and the Sensor Module Mounting.
 While ASA would be recommended, these parts can be printed at a default infill density with PLA 
-
-
-<p align="center">
-<img src="../../img/WBGT_Temp/wbgt_mount_asa.png" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_pla_or_asa.png" width="45%">
 </p>
 
 Continue by Printing the top mounting at 50% Infill Density. 
 This should be done with ASA 
-
 <p align="center">
-<img src="../../img/WBGT_Temp/wbgth_pcbholder_asa.png" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_mount_asa.png" width="50%">
 </p>
 
 Continue by Printing the Bottom PCB holder with ASA at 50% Infill Density. 
 This should be done with ASA 
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgth_pcbholder_asa.png" width="50%">
 
+
+Print 4 Middle Plates with center cutouts at 50% Infill Density also with ASA.
 <p align="center">
 <img src="../../img/WBGT_Temp/wbgt_middle_asa.png" width="50%">
 </p>
 
-Print 4 Middle Plates with center cutouts at 50% Infill Density also with ASA.
-
+Finally, Print 2 top plates that don't have a central cutout. 
+These must be printed with ASA at a 100% Infill Desnity 
 <p align="center">
 <img src="../../img/WBGT_Temp/wbgt_top_asa.png"  width="50%">
 </p>
-
-Finally, Print 2 top plates that don't have a central cutout. 
-These must be printed with ASA at a 100% Infill Desnity 
 
 <p align="center">
 <img src="../../img/ML22F/antenna_connector_in_enclosure.jpeg" width="50%">
@@ -195,7 +187,7 @@ Push the remaining NPT connector Female end and the connector bonded to the glob
 <img src="../../img/WBGT_Temp/wbgt_all_eletronics.png" width="50%">
 </p>
 
-The Following electrnics should now be needed  
+The Following electronics should now be needed as they are shown above
 - Adafruit SHT-45 Sensor
 - NTC Thermistor 10KOHM 3950K BEAD (DigiKey 570-1065-ND)
 - Voltaic Solar Panel (Model: P123 R2B) for recharging the battery 
@@ -204,42 +196,54 @@ The Following electrnics should now be needed
 
 4-conductor (4 wires) and 2-conductor (2 wires) cables are needed for the assembly
 
-<p align="center">
-<img src="../../img/WBGT_Temp/wbgt_qwiic_solder.png" width="50%">
-</p>
 
 Begin by soldering stripping the 4-conductor cable 
 Solder two of the wires/conductors to the "VIN" Positive and "GND" Ground Pins on the Qwiic adapter
 Make note of what color wire each pin is connected to 
-
 Solder the remaining set of conductors for the "SCL" and "SDA" Wires for the I2C 
 Make note of these colors as well.
 Keep a generous amount of excess cable for final assembly
 
-
 <p align="center">
-<img src="../../img/WBGT_Temp/wbgt_thermistor_solder.png" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_qwiic_solder.png" width="50%">
 </p>
+
 
 Next, take a 2-conductor cable, strip it, and solder each wire to the thermistor
 The colors/poles of these are negligible
 Note the heatshrink tubing that was cut and set on the wired before heating and soldering
-Keep a generous amount of excess cable for final assembly
+Keep a reasonable amount of excess cable for final assembly
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_thermistor_solder.png" width="50%">
+</p>
 
 
+Once soldering is done, ue a heat gun to seal the heatshrink over the joint
 <p align="center">
 <img src="../../img/WBGT_Temp/wbgt_thermistor_shrink.png" width="50%">
 </p>
 
-Once soldering is done, ue a heat gun to seal the heatshrink over the joint
-
-
+Using another 2-conductor cable, solder the positive and negative pads of the solar panel with generous solder
+Keep a generous amount of excess cable for final assembly
 <p align="center">
 <img src="../../img/solar-panel/solar_solder.jpeg" width="50%">
 </p>
 
-Using another 2-conductor cable, solder the positive and negative pads of the solar panel with generous solder
-Keep a generous amount of excess cable for final assembly
+With the soldered solar panel, prepare the globe and panel mount piece my mixing and applying epoxy to the angled mount
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_mount_epoxy.png" width="50%">
+</p>
+
+carefully mount the panel flush with the mount 
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_panel_bonded.png" width="50%">
+</p>
+
+finally, apply a generous amount of RTV Sealant to the solder connection of the solar panel 
+let this assembly dry overnight 
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_panel_sealed_rtv.png" width="50%">
+</p>
 
 
 # Interlude - set up software
@@ -248,123 +252,110 @@ If you have not done so already, this is a good time to set up the TTN connectio
 
 
 # Stage 6 - Mount the Electronics 
-For Final Assembly, use the hardware as metioned before 
 
 <p align="center">
-<img src="../../img/HTCC-AB02/attach_antenna_cable.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_stage6_all_parts.png" width="50%">
 </p>
+
+This is the most tedious step of the process
+The above parts are needed as shown and the hardware as metioned before
+Note that by now, the solar panel should already be bonded to the mount
+
 
 Screw in the PCB with MCU using #3 screws in the bottom PCB Holding plate and secure
-
 <p align="center">
-<img src="../../img/HTCC-AB02/insert_MCU.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_screw_in_pcb.png" width="50%">
 </p>
 
-Remove support material on the bottom Lid mount and thread a 1/4" NPT Cable gland through the corresponding hole as shown
 
-<p>
-<img src="../../img/HTCC-AB02/secure_MCU.jpeg" width="45%">
-<img src="../../img/HTCC-AB02/MCU_secured.jpeg" width="45%">
+Remove support material on the bottom Lid mount and thread a 1/4" NPT Cable gland through the corresponding hole as shown
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_threadin_gland.png" width="50%">
 </p>
 
 Thread the cables for the I2C temperature sensor, thermistor, and solar panel through the gland
 Ensure that the cables are threaded through as shown 
 <p align="center">
-<img src="../../img/HTCC-AB02/attach_antenna.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_all_wired_thru_gland.png" width="50%">
 </p>
 
 Connect the Positive and negative wires from the sensor's "VIN" and "GND" pins respectively into the "V+" And "G" labelled terminals on the PCB 
-
-<p align="center">
-<img src="../../img/firmware/RSSI.png" width="100%">
-</p>
-
 Connect the SCL and SDA wires from the sensor's "SCL" and "SDA" pins respectively into the labelled terminals on the PCB 
 <p align="center">
-<img src="../../img/firmware/RSSI.png" width="100%">
+<img src="../../img/WBGT_Temp/wbgt_connect_i2c_sensor.png" width="50%">
 </p>
 
 Connect the positive and negative wires from the solarpanel into the "VS" and "G" Solar terminals respectively 
 <p align="center">
-<img src="../../img/firmware/RSSI.png" width="100%">
+<img src="../../img/WBGT_Temp/wbgt_connect_panel.png" width="50%">
 </p>
 
 Connect both wires to the thermistor terminal as shown. Wire colors/polarity does not matter in this case
 <p align="center">
-<img src="../../img/firmware/RSSI.png" width="100%">
+<img src="../../img/WBGT_Temp/wbgt_connect_therm.png" width="50%">
 </p>
 
+Screw in the provided Antenna connector for the HTCC AB02 as shown
+Plug the connector into the MCU and screw on the antenna itself 
 
+This last step shows what the final wiring inside the PCB housing looks like
+Ensure that the PCB is responding as expected and has had firmware flashed
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_antenna_final_result.png" width="50%">
+</p>
+
+close the bottom PCB holder with the lid as shown 
+Using the threaded rods to align eveyrting is very recommended as shown
+Orient the mount so that the antenna is oriented towards the front enough so that the wires are not too strained
+Refer to the iumage on how this is done
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_close_up_pcbmount.png" width="50%">
+</p>
 
 # Stage 7 - Full Assembly of Housing 
 
-Solder wire leads onto the back of the solar panel
-
+Using the QWIIC Cable, connect the SHT-45 Sensor to the QWIIC Connector
+Tie these together to the Sensor Mounting piece with a ziptie or twist tie
 <p align="center">
-<img src="../../img/solar-panel/solar_solder.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_tied_i2csensor_qwiic.png" width="50%">
 </p>
 
-Using a multimeter, test the voltage coming through the wire leads. With lab lighting and the panel pointing generally at the lights, you should read at least 1 v.
-
+Push this together onto the posts of the middle plate and tuck in the wires as necessary
 <p align="center">
-<img src="../../img/solar-panel/solar_panel_test.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_mount_to_middle.png" width="50%">
 </p>
 
-Add a generous amount of RTV to the connection to prevent water damage. Seal all electrical connections.
-
+Place the middle plate with the sensors mounted on top of the PCB Mount as shown with the threaded rods through as shown
+It is recommended to orient the mounted sensors as shown for better wire management away from the front of the sensor
 <p align="center">
-<img src="../../img/solar-panel/solar_rtv.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_mount_i2csensor.png" width="50%">
 </p>
 
-Apply epoxy to the angled part of the solar panel stand and press firmly onto the solar panel as shown below. Let set overnight.
-
-<p>
-<img src="../../img/solar-panel/stand_epoxy.jpeg" width="45%">
-<img src="../../img/solar-panel/solar_stand.jpeg" width="45%">
-</p>
-
-Once epoxy and RTV are set, thread the wire leads through the gland and connect the V+ wire to the Vs terminal and the V- wire to the G terminal.
-
-<p>
-<img src="../../img/HTCC-AB02/solar_connect_leads.jpeg" width="45%">
-<img src="../../img/HTCC-AB02/solar_connected.jpeg" width="45%">
-</p>
-
-Test the voltage coming from the solar panel on the solar terminal as well as the Vs and Gnd pins of the MCU. If all connections are correct, the voltage should read at least 1 v as before.
-
+Stack the remaining three middle plates as shown for a total of five plates 
 <p align="center">
-<img src="../../img/solar-panel/solar_test.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_stack_middle_plates.png" width="50%">
 </p>
 
-# Stage 8 - close up and mount sensor
-
-Flatten and twist the sensor wires so they will not be in the way of any components when the cover is on. Close the cover, ensuring no wires are in between the housing and cover. Fasten four screws tightly.
-
+Stack the two closed-center top plates as shown
 <p align="center">
-<img src="../../img/ML22F/close_cover.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_stack_closed_plates.png" width="50%">
 </p>
 
-Tighten gland around cable to ensure no water infiltration is possible.
-
+Place the top mounting piece so that it is lined up with the bottom mount as shown 
 <p align="center">
-<img src="../../img/general/tighten_gland.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_mount_on.png" width="50%">
 </p>
 
-Add a label to both sides of the sensor housing.
-
+Place the black globe and solar panel mount at the top and thread the wingnuts on the top
+Tighten the assmebly down 
 <p align="center">
-<img src="../../img/general/label.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_solar_mount_on.png" width="50%">
 </p>
 
-Locate 2 mount plates and 4 6/32 screws.
-
+Finally, screw on the PVC Pipe with the black globe and push the thermistor wire through the groove on the mounting piece
 <p align="center">
-<img src="../../img/general/mount.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_thermistor_thru_globe.png" width="50%">
 </p>
 
-With the bubble level holes facing away from the housing, attach the mount plates by threading 2 screws each through the holes in the housing and into the interior threaded holes in the plates. Fasten tightly.
-
-<p>
-<img src="../../img/ML22F/mounted.jpeg" width="45%">
-<img src="../../img/ML22F/mounted_top.jpeg" width="45%">
-</p>
+The final assembly should look as shown: 
+Well Done!
