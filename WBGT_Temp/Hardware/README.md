@@ -191,6 +191,10 @@ Push the remaining NPT connector Female end and the connector bonded to the glob
 
 # Stage 5 - Preparing the Sensors and Solar Panel 
 
+<p align="center">
+<img src="../../img/WBGT_Temp/wbgt_all_eletronics.png" width="50%">
+</p>
+
 The Following electrnics should now be needed  
 - Adafruit SHT-45 Sensor
 - NTC Thermistor 10KOHM 3950K BEAD (DigiKey 570-1065-ND)
@@ -201,38 +205,41 @@ The Following electrnics should now be needed
 4-conductor (4 wires) and 2-conductor (2 wires) cables are needed for the assembly
 
 <p align="center">
-<img src="../../img/US-Sensor/soldering_sensor.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_qwiic_solder.png" width="50%">
 </p>
 
 Begin by soldering stripping the 4-conductor cable 
 Solder two of the wires/conductors to the "VIN" Positive and "GND" Ground Pins on the Qwiic adapter
 Make note of what color wire each pin is connected to 
 
-<p align="center">
-<img src="../../img/US-Sensor/sensor_soldered.jpeg" width="50%">
-</p>
-
 Solder the remaining set of conductors for the "SCL" and "SDA" Wires for the I2C 
 Make note of these colors as well.
 Keep a generous amount of excess cable for final assembly
+
+
 <p align="center">
-<img src="../../img/US-Sensor/gaskets.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_thermistor_solder.png" width="50%">
 </p>
 
 Next, take a 2-conductor cable, strip it, and solder each wire to the thermistor
 The colors/poles of these are negligible
+Note the heatshrink tubing that was cut and set on the wired before heating and soldering
 Keep a generous amount of excess cable for final assembly
 
 
 <p align="center">
-<img src="../../img/ML22F/housing_on_sensor.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_thermistor_shrink.png" width="50%">
+</p>
+
+Once soldering is done, ue a heat gun to seal the heatshrink over the joint
+
+
+<p align="center">
+<img src="../../img/solar-panel/solar_solder.jpeg" width="50%">
 </p>
 
 Using another 2-conductor cable, solder the positive and negative pads of the solar panel with generous solder
 Keep a generous amount of excess cable for final assembly
-<p align="center">
-<img src="../../img/HTCC-AB02/sensor_connected.jpeg" width="50%">
-</p>
 
 
 # Interlude - set up software
