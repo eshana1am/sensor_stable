@@ -102,7 +102,7 @@ Turn off power by moving the switch back to the OFF position.
 # Stage 4 - Housing Preparation
 
 <p align="center">
-<img src="../../WBGT_Temp/wbgt_all_shield_parts.png" width="100%">
+<img src="../../img/WBGT_Temp/wbgt_all_shield_parts.png" width="100%">
 </p>
 
 There are a total of 11 parts that need to be 3D Printed, as shown above with ASA type UV Resistant Filament
