@@ -162,24 +162,32 @@ These must be printed with ASA at a 100% Infill Desnity
 <img src="../../img/WBGT_Temp/wbgt_top_asa.png"  width="50%">
 </p>
 
+To prepare the black Globe
+Cut a 1/2" PVC Pipe down to around 8 1/2" in length using a hacksaw
+Push a 1/2" NPT connector Female end on the pipe
 <p align="center">
-<img src="../../img/ML22F/antenna_connector_in_enclosure.jpeg" width="50%">
+<img src="../../img/WBGT_Temp/wbgt_cut_pipe.png" width="50%">
 </p>
 
-To prepare the black Globe, drill/cut a 1/2" hole into an aluminum sphere 
-Once Drilling is done, spray paint the globe black using any matte black spray paint 
-<p align="center">
-<img src="../../img/ML22F/antenna_connector_in_enclosure.jpeg" width="50%">
+drill/cut a 1/2" hole into an aluminum sphere
+BE VERY CAREFUL 
+Use a smaller step-up drill 
+Drill until you can thread in the remaining 1/2" NPT Connector 
+ <p align="center">
+<img src="../../img/WBGT_Temp/wbgt_drill_ball.png" width="50%">
 </p>
 
-Once the Sphere is dry, it can be bonded to the male end of a 1/2" NPT Connector
 
-<p align="center">
-<img src="../../img/ML22F/antenna_connector_in_enclosure.jpeg" width="50%">
+Once Drilling is done, thread in the NPT Connctor and apply RTV 4500 Sealant
+Push this onto the other PVC Pipe end
+ <p align="center">
+<img src="../../img/WBGT_Temp/wbgt_screw_ball.png" width="50%">
 </p>
 
-Cut a 1/2" PVC Pipe down to no more than 6" in length.
-Push the remaining NPT connector Female end and the connector bonded to the globe onto the pipe 
+spray paint the globe black using any matte black spray paint 
+ <p align="center">
+<img src="../../img/WBGT_Temp/wbgt_paint_ball.png" width="50%">
+</p>
 
 # Stage 5 - Preparing the Sensors and Solar Panel 
 
